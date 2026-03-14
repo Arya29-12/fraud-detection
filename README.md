@@ -52,7 +52,7 @@ fraud-detection/
 ---
 ## 💻 Usage & Deployment
 ```bash
-git clone https://github.com/yourusername/fraud-detection.git
+git clone https://github.com/Arya29-12/fraud-detection.git
 cd fraud-detection
 ```
 
