@@ -1,7 +1,6 @@
 import joblib
 import os
 
-
 def save_model(model, model_name, folder="models"):
 
     if not os.path.exists(folder):
